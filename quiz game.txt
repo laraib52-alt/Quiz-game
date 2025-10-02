@@ -50,7 +50,8 @@ else:
    print("false\n")
 play_again = input("\nDo you want to play again? (yes/no): ").lower()
 if play_again != "yes":
- print("\nThanks for playing! Goodbye 👋")
+ print("\nThanks for playing! Goodbye ")
 
 print(f"your score is {score}\6")
+
 
