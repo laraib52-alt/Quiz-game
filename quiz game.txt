@@ -1,0 +1,56 @@
+print("welcome to QUIZ GAME OF CAPITAL COUNTRY NAMES")
+score=0
+print("what is capital of france:")
+print("paris\njapan\nindia\niran")
+answer=(input("enter your answer:")).lower()
+if answer=="paris":
+  print("correct!\n")
+  score+=1
+else:
+   print("false\n")
+print("what is capital of pakistan:")
+print("paris\njapan\nislamabad\niran")
+answer=(input("enter your answer:")).lower()
+if answer=="islamabad":
+  print("correct!\n")
+  score+=1
+else:
+   print("false\n")
+print("what is capital of iran:")
+print("paris\njapan\nindia\ntehran")
+answer=(input("enter your answer:")).lower()
+if answer=="tehran":
+  print("correct!\n")
+  score+=1
+else:
+  print("false\n")
+print("what is capital of saudi arabia:")
+print("paris\nriyadh\nindia\niran")
+answer=(input("enter your answer:")).lower()
+if answer=="riyadh":
+  print("correct!\n")
+  score+=1
+else:
+   print("false\n")
+print("what is capital of turkey:")
+print("paris\njapan\nankara\niran")
+answer=(input("enter your answer:")).lower()
+if answer=="ankara":
+  print("correct!\n")
+  score+=1
+else:
+   print("false\n")
+print("what is capital of UK:")
+print("paris\nlondon\nindia\niran")
+answer=(input("enter your answer:")).lower()
+if answer=="london":
+  print("correct!\n")
+  score+=1
+else:
+   print("false\n")
+play_again = input("\nDo you want to play again? (yes/no): ").lower()
+if play_again != "yes":
+ print("\nThanks for playing! Goodbye 👋")
+
+print(f"your score is {score}\6")
+
